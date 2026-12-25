@@ -52,7 +52,7 @@ src/app/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/ahmedknasr-dev/ngrx-ecommerce.git
+git clone https://github.com/ahmedknasr/ngrx-ecommerce.git
 cd ngrx-ecommerce
 ```
 
